@@ -158,7 +158,7 @@ function Calculator() {
 export default Calculator;
 ```
 
-## OUTPUT
+## OUTPUT  
 <img width="1868" height="875" alt="Screenshot 2025-09-12 132551" src="https://github.com/user-attachments/assets/3fb9519e-b7fc-4666-9742-aa07e70cfc6c" />
 
 <img width="1861" height="921" alt="Screenshot 2025-09-12 132604" src="https://github.com/user-attachments/assets/b717de7b-e10b-4a55-9ae8-4265c985d81f" />
